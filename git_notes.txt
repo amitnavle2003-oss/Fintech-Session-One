@@ -1,5 +1,28 @@
 git version
 git init- create a repository
 git add .- add in the repository
-
+git --version	Checks the installed Git version.
+git init	Initializes a new Git repository.
+git clone URL	Copies an existing remote repository to your computer.
+git status	Shows the status of modified, added and untracked files.
+git add .	Stages all changes for commit.
+git add filename	Stages a specific file.
+"git commit -m ""message"""	Saves staged changes with a message.
+git log	Displays the commit history.
+git diff	Shows changes made to files.
+git branch	Lists all local branches.
+git branch branch_name	Creates a new branch.
+git checkout branch_name	Switches to another branch.
+git switch branch_name	Switches branches (modern alternative).
+git merge branch_name	Merges another branch into the current branch.
+git remote -v	Displays connected remote repositories.
+git push	Uploads local commits to a remote repository.
+git pull	Downloads and integrates remote changes.
+git fetch	Downloads remote changes without merging them.
+git reset	Unstages changes or moves the current branch pointer.
+git stash	Temporarily saves uncommitted changes.
+git stash pop	Restores temporarily saved changes.
+git rm filename	Removes a file and stages its deletion.
+git show	Displays details of a particular commit.
+git help	Opens Git command help.
 
