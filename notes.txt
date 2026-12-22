@@ -1,0 +1,4 @@
+dir- to list the flies & folders
+cd- change directory to next folder 
+cd.. - to go back
+cls- clear the screen

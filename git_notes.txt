@@ -1,0 +1,5 @@
+git version
+git init- create a repository
+git add .- add in the repository
+
+
